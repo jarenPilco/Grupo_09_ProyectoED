@@ -1,0 +1,39 @@
+=== ESTADÍSTICAS DEL SISTEMA ===
+
+Total de Residuos: 3
+Residuos en Reciclaje: 0
+Vehículos Disponibles: 2
+
+=== POR TIPO DE RESIDUO ===
+vidrio: 1 residuos, 8,2 kg
+papel: 1 residuos, 5,0 kg
+
+=== UTILIDAD POR ZONA ===
+Centro:
+  Pendiente: 18,7 kg
+  Recolectado: 0,0 kg
+  Utilidad: -18,7
+Norte:
+  Pendiente: 5,0 kg
+  Recolectado: 0,0 kg
+  Utilidad: -5,0
+Sur:
+  Pendiente: 0,0 kg
+  Recolectado: 0,0 kg
+  Utilidad: 0,0
+Noreste:
+  Pendiente: 0,0 kg
+  Recolectado: 0,0 kg
+  Utilidad: 0,0
+Noroeste:
+  Pendiente: 0,0 kg
+  Recolectado: 0,0 kg
+  Utilidad: 0,0
+Industrial:
+  Pendiente: 0,0 kg
+  Recolectado: 0,0 kg
+  Utilidad: 0,0
+Residencial:
+  Pendiente: 0,0 kg
+  Recolectado: 0,0 kg
+  Utilidad: 0,0
